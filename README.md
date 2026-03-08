@@ -74,24 +74,28 @@ Follow these instructions to set up the project locally.
    cd digital-marketplace
 
 2. **Install dependencies**
+    ```bash 
     composer install
 
 3. **Set up environment variables**
     Copy .env.example to .env and configure your database and other services (see next section).
 
 4. **Generate application key**
+    ```bash 
     php artisan key:generate
 
 5. **Run database migrations**
-    php artisan migrate
+   ```bash  
+   php artisan migrate
 
 6. **Seed the database with sample data**
-    php artisan db:seed
+   ```bash  
+   php artisan db:seed
 
 7. **Start the development server**
-    php artisan serve
-
-    The application will be available at http://localhost:8000.
+   ```bash  
+       php artisan serve
+The application will be available at http://localhost:8000.
 
 ### Environment Variables
 Create or update your .env file with the following settings:
